@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Document</title>
+</head>
+<body bgcolor="#E3F2FD"> 
+
+  <!-- Encabezado -->
+  <table width="100%" height="200">
+    <tr> 
+      <td width="30%">
+        <center><img src="../HTML/gato logo.png" alt="Logo" width="300px"></center>
+      </td>
+      <td>
+        <center>
+          <h3 style="color:#1565C0;">EMPRESA TECNOLÓGICA</h3> 
+          <h1 style="color:#0D47A1;">Valdivia Rosas</h1> 
+        </center>
+      </td>
+    </tr>
+  </table>
+
+  <!-- Menú -->
+  <table width="100%">
+    <tr bgcolor="#1976D2" height="30"> 
+      <td width="30%"><font size="6px" color="white"><center>Empresa</center></font></td>
+      <td width="40%"><font size="6px" color="white"><center>Servicios</center></font></td>
+      <td width="30%"><font size="6px" color="white"><center>Productos</center></font></td>
+    </tr>
+  </table>
+
+  <!-- Contenido principal -->
+  <table width="100%">
+    <tr height="400">
+      <td width="30%">
+        <marquee behavior="alternate">
+          <h1 style="color:#1565C0;">ELIGE YA</h1>
+        </marquee>
+      </td>
+      <td width="70%">
+        <center>
+          <form action="/submit-form" method="post">
+
+            <!-- Datos personales -->
+            <fieldset>
+              <legend><b>Ingresa tus datos</b></legend>
+              <label for="nombre">Nombre</label><br>
+              <input type="text" id="nombre" name="nombre"><br><br>
+
+              <label for="email">Correo</label><br>
+              <input type="email" id="email" name="email"><br><br>
+
+              <label for="nacimiento">Fecha de nacimiento</label><br>
+              <input type="date" id="nacimiento" name="nacimiento"><br>
+            </fieldset>
+            <br>
+
+            <!-- Selección de servicio -->
+            <fieldset>
+              <legend><b>Escoger un servicio</b></legend>
+              <select name="servicio" id="servicio">
+                <option value="rd">Redes</option>
+                <option value="spte">Soporte Técnico</option>
+                <option value="des">Desarrollo Web</option>
+              </select>
+            </fieldset>
+            <br>
+
+            <!-- Método de pago -->
+            <fieldset>
+              <legend><b>Elige tipo de pago</b></legend>
+              <select id="pago" name="pago">
+                <option value="">Selecciona...</option>
+                <option value="yape">Yape</option>
+                <option value="efectivo">Pago Efectivo</option>
+                <option value="paypal">PayPal</option>
+              </select>
+            </fieldset>
+            <br>
+
+            <!-- Satisfacción -->
+            <fieldset>
+              <legend><b>Satisfacción por la atención</b></legend>
+              <input type="checkbox" id="bueno" name="satisfaccion" value="bueno">
+              <label for="bueno">Bueno</label><br>
+
+              <input type="checkbox" id="regular" name="satisfaccion" value="regular">
+              <label for="regular">Regular</label><br>
+
+              <input type="checkbox" id="malo" name="satisfaccion" value="malo">
+              <label for="malo">Malo</label>
+            </fieldset>
+            <br>
+
+            <!-- Comentario -->
+            <fieldset>
+              <legend><b>Comentario</b></legend>
+              <textarea id="comentario" name="comentario" cols="40" rows="5"></textarea>
+            </fieldset>
+            <br>
+
+            <!-- Botones -->
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Borrar">
+          </form>
+        </center>
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>
